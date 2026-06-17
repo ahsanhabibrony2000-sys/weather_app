@@ -1,0 +1,39 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #8f3ce7;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.app {
+  text-align: center;
+  background: rgba(0, 0, 0, 0.834);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.search-box {
+  margin-bottom: 20px;
+}
+
+input {
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+}
+
+button {
+  padding: 10px;
+  border: none;
+  background: #302bc0;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.weather-info h1 {
+  font-size: 60px;
+}
